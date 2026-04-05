@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OTP Verify</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="card">
+    <div class="icon">☁️✔</div>
+    <h2>Verify your OTP</h2>
+
+    <div class="otp-inputs">
+      <input type="text" maxlength="1">
+      <input type="text" maxlength="1">
+      <input type="text" maxlength="1">
+      <input type="text" maxlength="1">
+    </div>
+
+    <button onclick="verifyOTP()">Verify OTP</button>
+    <p class="resend-text">
+  Resend OTP in <span id="timer">30</span>s
+</p>
+<button id="resendBtn" disabled onclick="resendOTP()">Resend OTP</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
